@@ -1,5 +1,3 @@
-# Project plan
-
 ## Roles in project:
 
 ## Communication means:
