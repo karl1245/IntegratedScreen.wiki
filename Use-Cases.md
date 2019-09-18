@@ -49,7 +49,7 @@ Admin
 ## Alternative Scenario
  1. Admin activates the search bar by clicking on it.
  2. Admin enters the name of the desired location
- 3. Admin is able to see the message "no locations found"
+ 3. Admin is able to see the message "no web cam feeds found"
  4. Web cam feed remains unchanged
 
 # UC2.1.3 - Changing news feed
