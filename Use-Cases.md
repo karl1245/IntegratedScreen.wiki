@@ -8,11 +8,11 @@ User
 
 # UC2 - Change Information View
 ## Preconditions
-- User is on the Change Information View tab
+- Admin is on the Change Information View tab
 ## Primary Actor
 Admin
 ## Main Scenario
- 1. User can see the search fields from where to change the Weather feed, Web camera feed and News Feed
+ 1. Admin can see the search fields from where to change the Weather feed, Web camera feed and News Feed
 
 # UC2.1.1 - Changing weather feed
 ## Preconditions
