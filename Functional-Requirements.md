@@ -1,5 +1,5 @@
 There are two types of users: user and admin
-## 1. Users should be able to see the main integrated information screen view 
+## 1. Users should be able to see the main integrated information screen view [UC1](Use-Cases#uc1---integrated-screen-view)
 1.1 Users should be able to see the following information: weather feed, departures and arrivals in Tallinn Airport, Tallinn public transport routes, web camera feeds and news feeds.
 
 ## 2. Admins should be able to see the change information view [UC2](Use-Cases#uc2---change-information-view)
