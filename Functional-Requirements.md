@@ -5,9 +5,9 @@ There are two types of users: user and admin
 ## 2. Admins should be able to see the change information view
 2.1 Admins should be able to change the following information: weather feed, web camera feeds and news feeds.
  1. Admin should be able to change the location from where the weather feed is coming from.
-  - Admin should be able to search for a location by typing in a location in the search bar which is titled change weather location.
+   - Admin should be able to search for a location by typing in a location in the search bar which is titled change weather location.
  2. Admin should be able to change the location from where the web camera feed is coming from.
- - Admin should be able to search for a location by typing in a location in the search bar which is titled change web cam feed location.
+  - Admin should be able to search for a location by typing in a location in the search bar which is titled change web cam feed location.
  3. Admin should be able to change the location from where the news feed is coming from.
- - Admin should be able to search for a location by typing in a location in the search bar which is titled change news feed location.
+  - Admin should be able to search for a location by typing in a location in the search bar which is titled change news feed location.
 
