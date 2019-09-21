@@ -5,7 +5,7 @@
    * Tallinn public transport info
    * Web cameras from various locations
    * News feeds from various sites
-3. There must me an easy administrative tool, to change the info or location in the different data feeds.
+3. There must be an easy administrative tool, to change the info or location in the different data feeds.
 4. It should be a desktop app.
 5. There should be a way to resize the different data feeds.
 6. ...
