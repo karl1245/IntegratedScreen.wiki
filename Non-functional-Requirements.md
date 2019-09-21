@@ -1,4 +1,4 @@
-1. The application must work on a large screens (60’ screen).
+1. The application must work on a large screen: 60’ screen.
 2. The application must have at least these data feeds:
    * Weather in various locations
    * Departures and arrivals in Tallinn Airport
@@ -9,3 +9,4 @@
 4. It should be a desktop app.
 5. There should be a way to resize the different data feeds.
 6. ...
+7. ...
