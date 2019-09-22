@@ -12,7 +12,7 @@ User
 ## Primary Actor
 Admin
 ## Main Scenario
- 1. Admin can see the search fields from where to change the Weather feed, Web camera feed and News Feed
+ 1. Admin can see the search fields from where to change the Weather feed, Web camera feed and News Feed and a text field where to change the current Youtube video
 
 # UC2.1.1 - Changing weather feed
 ## Preconditions
