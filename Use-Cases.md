@@ -4,7 +4,7 @@
 ## Primary Actor
 User
 ## Main Scenario
- 1. User can see the following information on the screen: Weather in various locations, departures and arrivals in Tallinn Airport, Tallinn public transport, Web cameras from various locations, News feeds
+ 1. User can see the following information on the screen: Weather in various locations, departures and arrivals in Tallinn Airport, Tallinn public transport, Web cameras from various locations, News feeds, Current time and a Youtube video.
 
 # UC2 - Change Information View
 ## Preconditions
@@ -59,14 +59,33 @@ Admin
 ## Primary Actor
 Admin
 ## Main Scenario
- 1. Admin activates the search bar by clicking on it.
+ 1. Admin activates the search bar by clicking on it
  2. Admin enters the name of the desired location
  3. Admin is able to see a list of locations matching the users search
- 4. Admin is able to select the desired location which is alphabetically sorted by the names of the countries if there are multiple locations with the same name.
+ 4. Admin is able to select the desired location which is alphabetically sorted by the names of the countries if there are multiple locations with the same name
  5. Admin enters the Information Screen tab
  6. Admin is able to see that the news feed is now according to their change
 ## Alternative Scenario
- 1. Admin activates the search bar by clicking on it.
+ 1. Admin activates the search bar by clicking on it
  2. Admin enters the name of the desired location
  3. Admin is able to see the message "no news feeds found"
  4. News feed remains unchanged
+
+# UC2.1.4 - Changing Youtube video feed
+## Preconditions
+- Admin is on the Change Information View Tab
+- Admin is able to see the text field titled enter video link
+## Primary Actor
+Admin
+## Main Scenario
+ 1. Admin activates the text field by clicking on it
+ 2. Admin enters the link of the desired video
+ 3. Admin is able to see a message confirming that the video was found
+ 5. Admin enters the Information Screen tab
+ 6. Admin is able to see that the video is now according to their change
+## Alternative Scenario
+ 1. Admin activates the text field by clicking on it
+ 2. Admin enters the link of the desired video
+ 3. Admin is able to see a message saying that video was not found
+ 4. Youtube video feed remains unchanged
+
