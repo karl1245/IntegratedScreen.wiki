@@ -12,6 +12,6 @@ Communication with the customer takes places in Skype. Most of the team communic
 * Since we have active communication with the customer, the customer will let us know whether our solution is according to the customers needs or something needs to be changed or implemented.
 * Task is done when our tests have passed and customer is happy with our solution.
 ## Scope:
-* During 2nd iteration we will deliver weather and transport views functionality
+* During 2nd iteration we will deliver weather, youtube and transport views functionality
 * During 3rd iteration we will deliver live feeds functionality
 * During 4th iteration we will deliver camera view functionality
