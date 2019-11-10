@@ -1,7 +1,7 @@
 Main page:
 
-https://i.imgur.com/Unp3Yf1.png
+https://i.imgur.com/FnuofZf.png
 
 Admin page:
 
-https://i.imgur.com/amfabO8.png
+https://i.imgur.com/Xr7v6pr.png
