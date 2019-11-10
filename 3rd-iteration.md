@@ -3,4 +3,4 @@
  * Client was happy with our progress and approved the mockup with the difference that the plane arrivals/departures screen should alternate between arrivals and departures
  * [Requirements](Functional-Requirements)
  * Updated [mockups](Mockups) with screens from our app
- * [Project plan](Project-Plan)
+ * [Scope](Project-Plan)
