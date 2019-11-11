@@ -8,3 +8,10 @@
  * Download node.js: https://nodejs.org/en/download/
  * Run: `npm install -g @angular/cli`
  * To start the app go the the project root directory folder and run : `npm start`
+## Release notes:
+ * Added continuous integration in the form of a desktop app which updates itself 
+ * Frontend tweaks, now we have a frame of how the app should actually look like
+ * Work on the transport screen which now has the admin screen
+ * With the continous integration the youtube api won't actually load on the desktop app, so we need to fix that
+ * Added a timer
+ * The app now saves your previous API keys and other options
