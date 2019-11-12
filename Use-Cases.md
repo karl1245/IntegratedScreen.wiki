@@ -4,7 +4,7 @@
 ## Primary Actor
 User
 ## Main Scenario
- 1. User can see the following information on the screen: Weather in various locations, departures and arrivals in Tallinn Airport, Tallinn public transport, Web cameras from various locations, News feeds, Current time and a Youtube video.
+ 1. User can see the following information on the screen: Weather in various locations, departures and arrivals in Tallinn Airport, Tallinn public transport, News feeds, Current time and a Youtube video.
 
 # UC2 - Change Information View
 ## Preconditions
