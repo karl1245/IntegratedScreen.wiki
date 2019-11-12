@@ -1,6 +1,6 @@
 There are two types of users: user and admin
 ## 1. Users should be able to see the main integrated information screen view [UC1](Use-Cases#uc1---integrated-screen-view)
-1.1 Users should be able to see the following information: weather feed, departures and arrivals in Tallinn Airport, Tallinn public transport routes, web camera feeds, Youtube video feed, current time and news feeds.
+1.1 Users should be able to see the following information: weather feed, departures and arrivals in Tallinn Airport, Tallinn public transport routes, Youtube video feed, current time and news feeds.
 
  Mockup: https://i.imgur.com/Unp3Yf1.png
 
@@ -16,10 +16,8 @@ There are two types of users: user and admin
 
  Issue:https://github.com/karl1245/IntegratedScreen/issues/6
 
- 2. Admin should be able to change the location from where the web camera feed is coming from.
-  -  Admin should be able to search for a location by typing in a location in the search bar which is titled change web
-  
-cam feed location.[UC2.1.2](Use-Cases#uc212---changing-web-cam-feed)
+ 2. Admin should be able to change the route of the transport feed.
+  -  Admin should be able to search for a location by typing in a starting and ending location in the search bars of the view which is titled change transport feed location.[UC2.1.2](Use-Cases#uc212---changing-transport-feed)
  3. Admin should be able to change the location from where the news feed is coming from.
   -  Admin should be able to search for a location by typing in a location in the search bar which is titled change news
  feed location.[UC2.1.3](Use-Cases#uc213---changing-news-feed)
