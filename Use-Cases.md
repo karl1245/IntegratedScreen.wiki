@@ -33,24 +33,25 @@ Admin
  3. Admin is able to see the message "no locations found"
  4. Weather remains unchanged
 
-# UC2.1.2 - Changing web cam feed
+# UC2.1.2 - Changing transport feed
 ## Preconditions
 - Admin is on the Change Information View Tab
-- Admin is able to see the search bar titled change web cam feed
+- Admin is able to see the search bar titled change transport feed
 ## Primary Actor
 Admin
 ## Main Scenario
  1. Admin activates the search bar by clicking on it.
- 2. Admin enters the name of the desired location
- 3. Admin is able to see a list of locations matching the users search
- 4. Admin is able to select the desired location which is alphabetically sorted by the names of the countries if there are multiple locations with the same name.
+ 2. Admin enters the name of the desired starting location
+ 3. Admin enters the name of the desired ending location
+ 4. Admin presses submit
  5. Admin enters the Information Screen tab
- 6. Admin is able to see that the web cam feed is now according to their change
+ 6. Admin is able to see that the transport is now according to their change
 ## Alternative Scenario
  1. Admin activates the search bar by clicking on it.
- 2. Admin enters the name of the desired location
- 3. Admin is able to see the message "no web cam feeds found"
- 4. Web cam feed remains unchanged
+ 2. Admin enters the name of the desired starting location
+ 3. Admin enters the name of the desired ending location
+ 3. Admin is able to see the message "no routes found"
+ 4. Transport feed remains unchanged
 
 # UC2.1.3 - Changing news feed
 ## Preconditions
