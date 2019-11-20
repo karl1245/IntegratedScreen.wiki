@@ -16,8 +16,10 @@
  * Added a timer
  * The app now saves your previous API keys and other options
 
-#Edit:
+##Edit:
 7f0c0450722341ee81261d242f7fc348 News api key
+
+
 
 1caa9311609c76a5b73acf464655a43c
 Weather api key
