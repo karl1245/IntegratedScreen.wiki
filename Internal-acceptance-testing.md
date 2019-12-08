@@ -1,4 +1,5 @@
 ##Manual testing
+
 Since our app is mostly visual we will try input testing to see if it is possible at all for anyone to break our application.
 
 For UC1: User can see all the information which is currently implemented.
