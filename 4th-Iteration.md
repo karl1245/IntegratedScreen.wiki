@@ -8,10 +8,18 @@
  * [Automated tests](Automated-tests) work properly
  * We do not have separate extra meetings with the client, the client has our wiki so if he wants to check on us he can, if we have questions we can always ask them on skype.
 ## Running the code yourself
+ * With the source code:
  * Download node.js: https://nodejs.org/en/download/
+ * Go the the project root directory folder
  * Run: `npm install -g @angular/cli`
- * To start the app go the the project root directory folder and run : `npm install` and `npm start`
- * Or download our desktop app under release notes
+ * In order to have real-time flight information a proxy server must be started. 
+ * Run : `npm install` `node proxy-server` and `npm start`
+
+ * With an installer
+ * Download the approtriate .exe(windows) or appImage(linux) file
+ * Run the installer
+ * For flight data start the proxy server: `node proxy-server`
+ * Run the application
 ## Required api keys
  *  News api key: 7f0c0450722341ee81261d242f7fc348
  *  Weather api key: 1caa9311609c76a5b73acf464655a43c
