@@ -1,4 +1,3 @@
-##Guide
  - Once you have installed the program and want to uninstall
  - Right click the icon on your desktop
  - Choose the second option "open file location"
