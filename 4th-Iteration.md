@@ -1,3 +1,5 @@
+## Notes
+At this time the application has been optimized for 1920x1080 which is the resolution of the screen it will be running on. Flight data has a prerequisite of Node and starting node proxy-server in the terminal. At this point this will not be a issue since the application will be running on a Raspberry Pi which will be configured to run the server and start the application on boot.
 ## Sections
  * [Non functional requirements verification](Non-functional-requirements-verification)
  * [Peer review](Peer-review)
