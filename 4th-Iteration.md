@@ -1,10 +1,10 @@
 ## Sections
- * (Non functional requirements verification)[Non functional requirements verification]
- * (Peer review)[Peer-review]
- * (Peer review response)[Peer review response]
- * (Internal acceptance testing)[Internal acceptance testing]
- * All functionality described in (Functional Requirements)[Functional Requirements] works properly
- * (CI implementation)[CI implementation] works properly
+ * [Non functional requirements verification](Non-functional-requirements-verification)
+ * [Peer review](Peer-review)
+ * [Peer review response](Peer-review-response)
+ * [Internal acceptance testing](Internal-acceptance-testing)
+ * All functionality described in [Functional Requirements](Functional-Requirements) works properly
+ * [CI implementation](CI-implementation) works properly
  * [Automated tests](Automated-tests) work properly
 ## Running the code yourself
  * Download node.js: https://nodejs.org/en/download/
