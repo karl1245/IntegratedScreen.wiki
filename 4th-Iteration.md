@@ -26,6 +26,7 @@
  * Code cleanup, to ready for final build
 ## Response to Mentor
 He wrote : 
+
 Application
 
 -	What Edit > Undo, Redo, Cut, Copy, past, delete – will do ?
@@ -36,7 +37,9 @@ Application
 
 -	Window > Zoom – Do nothing
 
- Removed all those view/edit/zoom features as they are not meant to be on the final product, no right click or reload either
+Response:
 
-Map and Youtube/Vimeo are now on separate screens
+* Removed all those view/edit/zoom features as they are not meant to be on the final product, no right click or reload either
+
+* Map and Youtube/Vimeo are now on separate screens
 
