@@ -4,7 +4,7 @@
 ## Primary Actor
 User
 ## Main Scenario
- 1. User can see the following information on the screen: Weather in various locations, departures and arrivals in Tallinn Airport, Tallinn public transport, News feeds, Current time and a Youtube video.
+ 1. User can see the following information on the screen: Weather in various locations, departures and arrivals in Tallinn Airport, Tallinn public transport, News feeds, Current time and a Youtube/Vimeo video.
 
 # UC2 - Change Information View
 ## Preconditions
@@ -12,7 +12,7 @@ User
 ## Primary Actor
 Admin
 ## Main Scenario
- 1. Admin can see the search fields from where to change the Weather feed, Web camera feed and News Feed and a text field where to change the current Youtube video
+ 1. Admin can see the search fields from where to change the Weather feed, Web camera feed and News Feed and a text field where to change the current Youtube/Vimeo video
 
 # UC2.1.1 - Changing weather feed
 ## Preconditions
@@ -52,7 +52,7 @@ Admin
  3. Admin is able to see the message "no news feeds found"
  4. News feed remains unchanged
 
-# UC2.1.4 - Changing Youtube video feed
+# UC2.1.4 - Changing Youtube/Vimeo video feed
 ## Preconditions
 - Admin is on the Change Information View Tab
 - Admin is able to see the text field titled enter video link
@@ -68,5 +68,5 @@ Admin
  1. Admin activates the text field by clicking on it
  2. Admin enters the link of the desired video
  3. Admin is able to see a message saying that video was not found
- 4. Youtube video feed remains unchanged
+ 4. Youtube/Vimeo video feed remains unchanged
 
