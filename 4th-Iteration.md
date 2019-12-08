@@ -7,7 +7,6 @@
  * [CI implementation](CI-implementation) works properly
  * [Automated tests](Automated-tests) work properly
  * We do not have separate extra meetings with the client, the client has our wiki so if he wants to check on us he can, if we have questions we can always ask them on skype.
-## Running the code yourself
 ## Starting the application with the source code:
  * Download node.js: https://nodejs.org/en/download/
  * Go the the project root directory folder
