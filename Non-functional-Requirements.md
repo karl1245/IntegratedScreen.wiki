@@ -3,7 +3,6 @@
    * Weather in various locations
    * Departures and arrivals in Tallinn Airport
    * Tallinn public transport info
-   * Web cameras from various locations
    * News feeds from various sites
    * Video feed 
 3. There must be an easy administrative tool, to change the info or location in the different data feeds.
