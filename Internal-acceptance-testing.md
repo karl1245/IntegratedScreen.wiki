@@ -1,4 +1,4 @@
-##Manual testing
+## Manual testing
 
 Since our app is mostly visual we will try input testing to see if it is possible at all for anyone to break our application.
 
