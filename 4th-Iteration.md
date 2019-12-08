@@ -8,14 +8,14 @@
  * [Automated tests](Automated-tests) work properly
  * We do not have separate extra meetings with the client, the client has our wiki so if he wants to check on us he can, if we have questions we can always ask them on skype.
 ## Running the code yourself
- * With the source code:
+## With the source code:
  * Download node.js: https://nodejs.org/en/download/
  * Go the the project root directory folder
  * Run: `npm install -g @angular/cli`
  * In order to have real-time flight information a proxy server must be started. 
  * Run : `npm install` `node proxy-server` and `npm start`
 
- * With an installer
+## With an installer
  * Download the approtriate .exe(windows) or appImage(linux) file
  * Run the installer
  * For flight data start the proxy server: `node proxy-server`
