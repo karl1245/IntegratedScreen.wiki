@@ -5,7 +5,7 @@
  * (Internal acceptance testing)[Internal acceptance testing]
  * All functionality described in (Functional Requirements)[Functional Requirements] works properly
  * (CI implementation)[CI implementation] works properly
- * (Automated tests)[Automated tests] work properly
+ * (Automated-tests)[Automated tests] work properly
 ## Running the code yourself
  * Download node.js: https://nodejs.org/en/download/
  * Run: `npm install -g @angular/cli`
