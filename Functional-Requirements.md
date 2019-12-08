@@ -22,8 +22,8 @@ There are two types of users: user and admin
 
  Issue: https://github.com/karl1245/IntegratedScreen/issues/6
 
-3. Admin should be able to change the Youtube video feed.
-  -  Admin should be able to enter a Youtube video link in the field which is titled enter video link.[UC2.1.4](Use-Cases#uc214---changing-youtube-video-feed)
+3. Admin should be able to change the Youtube/Vimeo video feed.
+  -  Admin should be able to enter a Youtube/Vimeo video link in the field which is titled enter video link.[UC2.1.4](Use-Cases#uc214---changing-youtube-video-feed)
 
  Issue: https://github.com/karl1245/IntegratedScreen/issues/8
 
