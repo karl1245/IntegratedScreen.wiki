@@ -36,7 +36,7 @@ Application
 
 -	Window > Zoom – Do nothing
 
-* Removed all those view/edit/zoom features as they are not meant to be on the final product, no right click or reload either
+ Removed all those view/edit/zoom features as they are not meant to be on the final product, no right click or reload either
 
-* Map and Youtube/Vimeo are now on separate screens
+Map and Youtube/Vimeo are now on separate screens
 
